@@ -373,6 +373,46 @@ section>.wrap{position:relative;z-index:1}
 .ip th:nth-child(4),.ip td:nth-child(4){display:none}
 .nav ul li:nth-child(n+4){display:none}
 }
+
+/* ===== mobile ===== */
+.more{display:none}
+@media (max-width:860px){
+.nav ul li:nth-child(n){display:block}
+.nav ul li:nth-child(1),.nav ul li:nth-child(4),.nav .dk{display:none}
+.nav ul{gap:0;margin-right:-8px}.nav ul a{padding:0 8px;line-height:56px}
+.nav b{font-size:12.5px;letter-spacing:.06em;white-space:nowrap}
+.tscroll{overflow:visible}
+.ip,.ip tbody{display:block;min-width:0;width:100%}.ip thead{display:none}
+.ip tr{display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;column-gap:12px;row-gap:2px;align-items:center;padding:15px 0;border-bottom:1px solid var(--dline)}
+.ip tr td{display:block;padding:0;border:0}
+.ip td:nth-child(1){grid-area:1/1}.ip td:nth-child(2){grid-area:1/2;font-size:13px;color:var(--dmute)}
+.ip td:nth-child(3){grid-area:2/1/auto/-1;min-width:0;font-size:16px;line-height:1.55}
+.ip td:nth-child(4){display:block;align-self:end;grid-area:3/1/auto/4;font-size:14px;color:#D5D9DD}
+.ip td:nth-child(5){align-self:start;grid-area:4/1/auto/4;font-size:13px;color:var(--dmute)}
+.ip td:nth-child(6){grid-area:3/4/span 2/auto}
+.ip button{min-height:44px;padding:0 14px}
+.js .fold.all{display:none}.js .fold.part .app:nth-child(n+5){display:none}
+.js .fold.open{display:grid}.js .fold.open .app:nth-child(n){display:grid}
+.more{display:block;width:100%;min-height:50px;margin-top:20px;font:inherit;font-size:15.5px;font-weight:700;color:var(--ink);background:var(--white);border:1px solid var(--ink);cursor:pointer}
+.js .fh{display:none}
+.draw{overflow:visible}
+.draw[viewBox^="0 0 520"] text{font-size:23px!important}
+.draw[viewBox^="0 -46 400"] text{font-size:19px!important}
+.draw[viewBox^="0 0 360"] text{font-size:18px!important}
+.rg{grid-template-columns:minmax(0,1fr)!important}.rg svg{width:100%;max-width:260px}
+.go a,.app a,.app.sm a{display:inline-flex;align-items:center;min-height:44px;margin-top:0;font-size:14.5px}
+.contact ul{gap:0}.contact ul a{display:inline-flex;align-items:center;min-height:48px}
+.row{height:auto;min-height:50px;cursor:pointer}.row .t{min-height:50px}.gbar{top:9px;height:32px}
+.row .lb{white-space:normal;overflow:visible;font-size:13px;line-height:1.3;padding:6px 10px 6px 0}
+.etc2 .qc button{margin-left:0}
+#lbx{position:fixed;z-index:2;min-height:44px;background:rgba(15,18,21,.85)}
+.lb-bg{overscroll-behavior:contain}
+.lb-bg.zm{place-items:start;padding:72px 0 24px}
+.lb-bg.zm img{max-width:none;max-height:none;width:230vw}
+.lbh{position:fixed;left:0;right:0;bottom:22px;text-align:center;color:#fff;font-size:14px;pointer-events:none}
+.zm .lbh{display:none}
+}
+@media (min-width:861px){.lbh{display:none}}
 </style>
 </head>
 <body>
@@ -385,7 +425,7 @@ section>.wrap{position:relative;z-index:1}
 <li><a href="#career">경력</a></li>
 <li><a href="#projects">프로젝트</a></li>
 <li><a href="#fit">분야</a></li>
-<li><a href="#creds">특허·자격</a></li>
+<li><a href="#creds">특허<span class="dk">·자격</span></a></li>
 <li><a href="#contact">연락처</a></li>
 </ul>
 </div>
@@ -671,7 +711,7 @@ section>.wrap{position:relative;z-index:1}
 </section>
 </main>
 
-<div class="lb-bg" id="lb" role="dialog" aria-modal="true" aria-label="증명서 보기"><button type="button" id="lbx">닫기</button><img id="lbi" alt=""></div>
+<div class="lb-bg" id="lb" role="dialog" aria-modal="true" aria-label="증명서 보기"><button type="button" id="lbx">닫기</button><img id="lbi" alt=""><span class="lbh">사진을 누르면 크게 보입니다</span></div>
 
 <script>
 (function(){
@@ -735,7 +775,7 @@ b.style.left=((x.s-S)/E*100)+'%';b.style.width=Math.max((x.e-x.s)/E*100,1.4)+'%'
 b.setAttribute('aria-label',x.n+' '+x.p);
 if(x.e-x.s>=3)b.textContent=(x.e>=2027?Math.floor(x.s)+'–':Math.floor(x.s)+'–'+Math.floor(x.e));
 b.addEventListener('click',function(){stopAuto();document.getElementById('detail').setAttribute('aria-live','polite');show(i)});
-t.appendChild(b);row.appendChild(lb);row.appendChild(t);gantt.appendChild(row);bars.push(b);
+t.appendChild(b);row.appendChild(lb);row.appendChild(t);row.addEventListener('click',function(e){if(e.target!==b)b.click()});gantt.appendChild(row);bars.push(b);
 });
 show(0);
 
@@ -764,6 +804,19 @@ document.querySelectorAll('.card').forEach(function(c){cio.observe(c)});
 var bar=document.getElementById('bar'),tick=false;
 function prog(){var h=document.documentElement;var m=h.scrollHeight-h.clientHeight;bar.style.transform='scaleX('+(m>0?h.scrollTop/m:0)+')';tick=false}
 window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(prog)}},{passive:true});prog();
+})();
+
+/* mobile */
+(function(){
+var r=document.querySelector('.apps.r');
+if(r){var h=r.previousElementSibling,all=h&&h.classList.contains('cwh'),n=all?r.children.length:r.children.length-4;
+r.classList.add('fold',all?'all':'part');if(all)h.classList.add('fh');
+var m=document.createElement('button');m.type='button';m.className='more';m.setAttribute('aria-expanded','false');m.textContent='나머지 '+n+'개 더 보기';
+m.addEventListener('click',function(){var o=r.classList.toggle('open');m.setAttribute('aria-expanded',o);m.textContent=o?'접기':'나머지 '+n+'개 더 보기';if(!o)m.scrollIntoView({block:'center'})});
+r.after(m)}
+var L=document.getElementById('lb'),I=document.getElementById('lbi'),q=window.matchMedia('(max-width:860px)');
+new MutationObserver(function(){if(!L.classList.contains('open')&&L.classList.contains('zm'))L.classList.remove('zm')}).observe(L,{attributes:true,attributeFilter:['class']});
+I.addEventListener('click',function(){if(!q.matches)return;var z=L.classList.toggle('zm');L.scrollTop=0;L.scrollLeft=z?(L.scrollWidth-L.clientWidth)/2:0});
 })();
 </script>
 </body>
