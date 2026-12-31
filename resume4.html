@@ -479,7 +479,7 @@ section>.wrap{position:relative;z-index:1}
 .made2{margin-top:44px;padding-top:18px;border-top:1px solid var(--dline);font-size:14.5px;color:var(--dmute)}.made2 b{color:var(--paper);margin-left:6px}
 #list{padding-top:clamp(56px,7vw,88px)}
 @media (max-width:860px){
-nav.nav ul li:nth-child(4){display:block}nav.nav ul li:nth-child(5){display:none}
+nav.nav ul li:nth-child(4),nav.nav ul li:nth-child(6){display:none}nav.nav ul li:nth-child(5){display:block}
 .h4 .meta{font-size:14.5px;gap:4px 10px}.h4 .meta span+span::before{margin-right:10px}.h4 .lede{max-width:none}
 .hxw{position:relative;top:auto;right:auto;width:auto;margin:10px -20px 0}
 #hx{height:min(76vw,340px);-webkit-mask-image:none;mask-image:none}
@@ -516,6 +516,20 @@ nav.nav ul li:nth-child(4){display:block}nav.nav ul li:nth-child(5){display:none
 #calm{font:inherit;font-size:13px;font-weight:500;color:var(--dmute);background:none;border:1px solid var(--dline);min-height:34px;padding:0 12px;cursor:pointer}#calm:hover{color:#fff;border-color:var(--dmute)}
 .calm *,.calm *::before,.calm *::after{animation-play-state:paused!important}
 @media (max-width:860px){#calm{min-height:44px}}
+
+.dm{border:1px solid var(--ink);margin-bottom:28px;background:var(--white)}
+.dmh{padding:clamp(22px,3.4vw,38px) clamp(20px,3.4vw,40px) 24px;border-bottom:1px solid var(--line)}.dmh .tag{font-size:14px;font-weight:700;color:var(--blue)}
+.dmh h3{font-size:clamp(23px,2.9vw,33px);font-weight:800;letter-spacing:-.03em;line-height:1.3;margin:6px 0 8px}.dmh p{color:#3A4047;font-size:16px}
+.dmg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.dmi{padding:26px clamp(20px,3.4vw,40px) 32px;display:flex;flex-direction:column;gap:22px}
+.dmi fieldset{border:0;margin:0;padding:0;min-width:0}.dmi legend,.rgl{font-size:15px;font-weight:700;padding:0;margin-bottom:9px}
+.op{display:flex;flex-wrap:wrap;gap:7px}.op button{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 14px;background:var(--paper);border:1px solid var(--line);color:var(--ink);cursor:pointer}.op button:hover{border-color:var(--ink)}.op [aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.rgl{display:grid;grid-template-columns:1fr auto;align-items:baseline;margin:0}.rgl output{font-family:var(--en);font-size:21px;font-weight:700;color:var(--blue)}.rgl input{grid-column:1/-1;width:100%;height:36px;margin:0;accent-color:var(--blue)}
+.dmo{background:var(--ink);color:var(--paper);padding:26px clamp(20px,3vw,34px) 32px}.oh{display:block;font-size:14px;font-weight:700;color:var(--dmute);margin-bottom:10px}
+#dmp{list-style:none;margin:0 0 26px;padding:0}#dmp li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 14px;padding:13px 0;border-top:1px solid var(--dline)}#dmp li:last-child{border-bottom:1px solid var(--dline)}
+#dmp i{grid-row:1/3;font-style:normal;font-family:var(--en);font-size:15px;font-weight:700;color:var(--blue-l);padding-top:2px}#dmp b{font-size:17px;font-weight:800;letter-spacing:-.02em}#dmp span{font-size:14px;color:#C9CED6;line-height:1.5}#dmp .no{display:block;font-size:15px;color:#C9CED6}
+#dmx{margin:0;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;font:inherit;font-size:15px;line-height:1.7;background:var(--ink2);border-left:3px solid var(--blue-l);padding:16px 18px;min-height:212px}
+@media (max-width:860px){.dm{margin-left:-20px;margin-right:-20px;border-left:0;border-right:0}.dmg{grid-template-columns:minmax(0,1fr)}}
 
 /* ===== mobile ===== */
 .more{display:none}
@@ -567,6 +581,7 @@ nav.nav ul li:nth-child(4){display:block}nav.nav ul li:nth-child(5){display:none
 <li><a href="#about">소개</a></li>
 <li><a href="#eng">개발</a></li>
 <li><a href="#projects">프로젝트</a></li>
+<li><a href="#ai">AI 도구</a></li>
 <li><a href="#career">경력</a></li>
 <li><a href="#creds">특허<span class="dk">·자격</span></a></li>
 <li><a href="#contact">연락처</a></li>
@@ -610,8 +625,8 @@ nav.nav ul li:nth-child(4){display:block}nav.nav ul li:nth-child(5){display:none
 <p class="big rv">부품 하나가 <em>도면에서 양산까지</em> 가는 길을, 고객사와 현장 사이에서 끝까지 챙겨 본 사람입니다.</p>
 <div class="txt">
 <p class="rv">평화산업 기술연구소에서 자동차용 호스를 설계했고, 개발보증팀에서 현대·기아·대우의 승인과 양산 일정을 관리했습니다. 이후 벤처기업에서 골전도 스피커를 개발하며 LG와 삼성의 승인을 맡았습니다.</p>
-<p class="rv">2009년부터는 제 사업을 운영하며 고객사 일정에 맞춰 납품하고, 차량의 부품 상태를 판단해 수리하는 일을 했습니다.</p>
-<p class="note rv">최근에는 AI로 업무용 서비스를 직접 만들고 있습니다. 제조 현장을 아는 사람이 도구까지 만들면 서류와 반복 업무를 크게 줄일 수 있다고 생각합니다.</p>
+<p class="rv">2009년부터는 제 사업을 운영하며 고객사 일정에 맞춰 납품했고, 직접 만든 제품과 소싱한 제품을 온라인으로 판매했습니다. 2020년부터는 차량의 부품 상태를 판단해 수리하고 판매했습니다.</p>
+<p class="note rv">요즘은 고객 요청, 서류, 제품 정보처럼 사람 손이 반복해서 가는 일을 AI 도구로 줄이는 데 관심이 많습니다. 아래에 직접 써 보실 수 있는 시연을 넣었습니다.</p>
 </div>
 </div>
 </div>
@@ -683,7 +698,7 @@ nav.nav ul li:nth-child(4){display:block}nav.nav ul li:nth-child(5){display:none
 
 <div class="ft rv">
 <span class="tag">PROJECT 01<span class="org">평화산업 기술연구소 · 2000–2004</span></span>
-<h3>재단 공정을 없앤 노커팅 호스 성형 기술</h3>
+<h3>나중에 자르지 않고,<br>처음부터 맞게 만든 노커팅 호스</h3>
 <p>호스를 성형한 뒤 잘라서 길이를 맞추던 공정을 없앴습니다. 아이디어를 내고 개발을 주도했습니다.</p>
 <div class="flm" id="flm-hose">
 <div class="fv"><video muted playsinline preload="none" poster="assets/v_hose.jpg" src="assets/v_hose.mp4" aria-label="고무 호스를 맨드릴에 끼워 찜 성형하면 수축해서 도면 치수대로 완성되는 3D 영상"></video></div>
@@ -728,9 +743,41 @@ nav.nav ul li:nth-child(4){display:block}nav.nav ul li:nth-child(5){display:none
 </div>
 </section>
 
+<section id="ai" style="background:var(--white);border-top:1px solid var(--line)">
+<div class="wrap">
+<div class="head rv"><span class="eyebrow">04 — AI TOOLS</span><h2>반복되는 일은<br>도구로 바꿉니다</h2><p>개발자 출신은 아니지만, AI를 활용해 기획부터 개발, 배포까지 직접 합니다. 2026년에 13개를 만들었습니다.</p></div>
+<div class="dm rv" id="dm">
+<div class="dmh"><span class="tag">직접 써 보세요</span><h3>조건만 고르면 제품과 서류가 나옵니다</h3><p>소재나 부품을 만드는 회사에서 고객 문의에 답하는 일을 가정해 만든 시연입니다. 제품은 모두 가상입니다.</p></div>
+<div class="dmg">
+<div class="dmi">
+<fieldset><legend>1. 쓰는 곳</legend><div class="op" data-k="use"><button type="button" aria-pressed="true">기어</button><button type="button" aria-pressed="false">베어링</button><button type="button" aria-pressed="false">전기 접점</button><button type="button" aria-pressed="false">슬라이드 레일</button><button type="button" aria-pressed="false">고온 설비</button></div></fieldset>
+<label class="rgl">2. 최고 사용 온도 <output id="dmt">120℃</output><input type="range" id="dmr" min="60" max="260" step="10" value="120"></label>
+<fieldset><legend>3. 함께 볼 조건</legend><div class="op" data-k="c"><button type="button" aria-pressed="true">플라스틱에 닿음</button><button type="button" aria-pressed="false">식품 설비</button><button type="button" aria-pressed="false">물이 닿음</button></div></fieldset>
+<fieldset><legend>4. 필요한 서류</legend><div class="op" data-k="d"><button type="button" aria-pressed="true">안전자료(MSDS)</button><button type="button" aria-pressed="true">시험성적서</button><button type="button" aria-pressed="false">제품 규격서</button></div></fieldset>
+<fieldset><legend>5. 회신 언어</legend><div class="op one" data-k="l"><button type="button" aria-pressed="true">한국어</button><button type="button" aria-pressed="false">English</button></div></fieldset>
+</div>
+<div class="dmo"><b class="oh">추천 제품</b><ul id="dmp" aria-live="polite"></ul><b class="oh">고객에게 보낼 회신</b><pre id="dmx"></pre></div>
+</div>
+</div>
+<div class="ft rv">
+<span class="tag">SUREDEAL<span class="org">(주)슈어딜 · 2026–현재</span></span>
+<h3>종이 계약을 바꾼 전자계약 서비스</h3>
+<p>중고차 매매 현장에서 겪은 문제를 풀려고 만들었습니다. 구매자 본인 확인, 고지 내용 확인, 전자서명을 거치고 그 과정을 기록으로 남깁니다. 현재 매매상사에서 쓰고 있습니다.</p>
+<div class="shots" id="shots">
+<button type="button" class="shot" data-lb="assets/sd1.jpg" data-cap="슈어딜 소개 화면"><img src="assets/sd1.jpg" alt="슈어딜 소개 화면" loading="lazy"></button>
+<button type="button" class="shot" data-lb="assets/sd3.jpg" data-cap="계약 조회 화면"><img src="assets/sd3.jpg" alt="슈어딜 계약 조회 화면" loading="lazy"></button>
+<button type="button" class="shot" data-lb="assets/sd4.jpg" data-cap="딜러 실적 화면"><img src="assets/sd4.jpg" alt="슈어딜 딜러 실적 화면" loading="lazy"></button>
+</div>
+<p class="go"><a href="https://suredeal.kr/biz/" target="_blank" rel="noopener">suredeal.kr/biz 열어 보기</a></p>
+</div>
+<div class="apps x3 rv"><div class="app"><button type="button" class="th" data-lb="assets/a_cartos.jpg" data-cap="카토스"><img src="assets/a_cartos.jpg" alt="카토스 화면" loading="lazy"></button><b>카토스</b><span>카센터 조합원의 공동 주문, 배송 추적, 정산을 한곳에서 처리합니다.</span><i class="mt"><em>웹앱</em><em>협동조합용</em></i><a href="https://korahnchild-cmd.github.io/cartos/" target="_blank" rel="noopener">열어 보기</a></div><div class="app"><button type="button" class="th" data-lb="assets/a_meat.jpg" data-cap="눈대중 MeatSnap"><img src="assets/a_meat.jpg" alt="눈대중 MeatSnap 화면" loading="lazy"></button><b>눈대중 MeatSnap</b><span>고기 사진을 찍으면 정량이 맞는지 알려 줍니다.</span><i class="mt"><em>웹앱</em><em class="pt">특허 출원 1건</em></i><a href="https://meatsnap.vercel.app/" target="_blank" rel="noopener">열어 보기</a></div><div class="app"><button type="button" class="th" data-lb="assets/a_blind.jpg" data-cap="블라인드스팟"><img src="assets/a_blind.jpg" alt="블라인드스팟 화면" loading="lazy"></button><b>블라인드스팟</b><span>사업계획의 약점을 AI가 찾고 자문위원이 교차 검증합니다.</span><i class="mt"><em>웹 서비스</em><em class="pt">특허 출원 3건</em></i><a href="https://korahnchild-cmd.github.io/blindspotlite/" target="_blank" rel="noopener">열어 보기</a></div></div>
+<div class="self rv"><b>지금 보고 계신 이 웹페이지도 김성훈이 직접 만들었습니다.</b><span>움직이는 자동차 도면과 호스, 검사 지그, 스피커의 3D 영상까지 모두 포함입니다.</span></div>
+</div>
+</section>
+
 <section id="career" class="dark">
 <div class="wrap">
-<div class="head rv"><span class="eyebrow">04 — CAREER</span><h2>26년을 한 장으로</h2><p>막대를 누르면 그 시기에 한 일이 아래에 나옵니다.</p></div>
+<div class="head rv"><span class="eyebrow">05 — CAREER</span><h2>26년을 한 장으로</h2><p>막대를 누르면 그 시기에 한 일이 아래에 나옵니다.</p></div>
 <div class="legend rv"><span><i style="background:var(--blue-l)"></i>설계 2000–2009</span><span><i style="background:var(--orange)"></i>디자인·기획 2006–2021</span><span><i style="background:var(--green)"></i>사업·개발 2020–현재</span></div>
 <div class="gscroll rv"><div class="gantt" id="gantt">
 <div class="axis"><span></span><div class="t"><span style="left:0">2000</span><span style="left:18.52%">2005</span><span style="left:37.04%">2010</span><span style="left:55.56%">2015</span><span style="left:74.07%">2020</span><span style="left:92.59%">2025</span></div></div>
@@ -778,25 +825,6 @@ nav.nav ul li:nth-child(4){display:block}nav.nav ul li:nth-child(5){display:none
 <div class="lgw"><div class="lgr"><img src="assets/l_hyundai.jpg" alt="현대백화점" style="height:44px"><img src="assets/l_ckd.jpg" alt="종근당건강" style="height:36px"><img src="assets/l_magicchef.jpg" alt="매직쉐프" style="height:39px"><img src="assets/l_zenith.jpg" alt="두산위브더제니스" style="height:45px"><img src="assets/l_dtro.jpg" alt="대구도시철도공사" style="height:50px"><img src="assets/l_dgtp.jpg" alt="대구테크노파크" style="height:30px"><img src="assets/l_krifi.jpg" alt="한국패션산업연구원" style="height:62px"><img src="assets/l_gitc.jpg" alt="경북IT융합산업기술원" style="height:30px"><img src="assets/l_yu.jpg" alt="영남대학교" style="height:39px"><img src="assets/l_dcu.jpg" alt="대구가톨릭대학교" style="height:30px"><img src="assets/l_knu.jpg" alt="경북대학교" style="height:34px"><img src="assets/l_yy.jpg" alt="법무법인 양영&amp;정훈" style="height:32px"><span aria-hidden="true" class="lgd"><img src="assets/l_hyundai.jpg" alt="" data-a="현대백화점" style="height:44px"><img src="assets/l_ckd.jpg" alt="" data-a="종근당건강" style="height:36px"><img src="assets/l_magicchef.jpg" alt="" data-a="매직쉐프" style="height:39px"><img src="assets/l_zenith.jpg" alt="" data-a="두산위브더제니스" style="height:45px"><img src="assets/l_dtro.jpg" alt="" data-a="대구도시철도공사" style="height:50px"><img src="assets/l_dgtp.jpg" alt="" data-a="대구테크노파크" style="height:30px"><img src="assets/l_krifi.jpg" alt="" data-a="한국패션산업연구원" style="height:62px"><img src="assets/l_gitc.jpg" alt="" data-a="경북IT융합산업기술원" style="height:30px"><img src="assets/l_yu.jpg" alt="" data-a="영남대학교" style="height:39px"><img src="assets/l_dcu.jpg" alt="" data-a="대구가톨릭대학교" style="height:30px"><img src="assets/l_knu.jpg" alt="" data-a="경북대학교" style="height:34px"><img src="assets/l_yy.jpg" alt="" data-a="법무법인 양영&amp;정훈" style="height:32px"></span></div></div>
 </div>
 
-</div>
-</section>
-
-<section id="ai" style="background:var(--white);border-top:1px solid var(--line)">
-<div class="wrap">
-<div class="head rv"><span class="eyebrow">05 — AI TOOLS</span><h2>필요한 도구는 직접 만듭니다</h2><p>개발자 출신은 아니지만, AI를 활용해 기획부터 개발, 배포까지 직접 합니다. 2026년에 13개를 만들었습니다.</p></div>
-<div class="ft rv">
-<span class="tag">SUREDEAL<span class="org">(주)슈어딜 · 2026–현재</span></span>
-<h3>종이 계약을 바꾼 전자계약 서비스</h3>
-<p>중고차 매매 현장에서 겪은 문제를 풀려고 만들었습니다. 구매자 본인 확인, 고지 내용 확인, 전자서명을 거치고 그 과정을 기록으로 남깁니다. 현재 매매상사에서 쓰고 있습니다.</p>
-<div class="shots" id="shots">
-<button type="button" class="shot" data-lb="assets/sd1.jpg" data-cap="슈어딜 소개 화면"><img src="assets/sd1.jpg" alt="슈어딜 소개 화면" loading="lazy"></button>
-<button type="button" class="shot" data-lb="assets/sd3.jpg" data-cap="계약 조회 화면"><img src="assets/sd3.jpg" alt="슈어딜 계약 조회 화면" loading="lazy"></button>
-<button type="button" class="shot" data-lb="assets/sd4.jpg" data-cap="딜러 실적 화면"><img src="assets/sd4.jpg" alt="슈어딜 딜러 실적 화면" loading="lazy"></button>
-</div>
-<p class="go"><a href="https://suredeal.kr/biz/" target="_blank" rel="noopener">suredeal.kr/biz 열어 보기</a></p>
-</div>
-<div class="apps x3 rv"><div class="app"><button type="button" class="th" data-lb="assets/a_cartos.jpg" data-cap="카토스"><img src="assets/a_cartos.jpg" alt="카토스 화면" loading="lazy"></button><b>카토스</b><span>카센터 조합원의 공동 주문, 배송 추적, 정산을 한곳에서 처리합니다.</span><i class="mt"><em>웹앱</em><em>협동조합용</em></i><a href="https://korahnchild-cmd.github.io/cartos/" target="_blank" rel="noopener">열어 보기</a></div><div class="app"><button type="button" class="th" data-lb="assets/a_meat.jpg" data-cap="눈대중 MeatSnap"><img src="assets/a_meat.jpg" alt="눈대중 MeatSnap 화면" loading="lazy"></button><b>눈대중 MeatSnap</b><span>고기 사진을 찍으면 정량이 맞는지 알려 줍니다.</span><i class="mt"><em>웹앱</em><em class="pt">특허 출원 1건</em></i><a href="https://meatsnap.vercel.app/" target="_blank" rel="noopener">열어 보기</a></div><div class="app"><button type="button" class="th" data-lb="assets/a_blind.jpg" data-cap="블라인드스팟"><img src="assets/a_blind.jpg" alt="블라인드스팟 화면" loading="lazy"></button><b>블라인드스팟</b><span>사업계획의 약점을 AI가 찾고 자문위원이 교차 검증합니다.</span><i class="mt"><em>웹 서비스</em><em class="pt">특허 출원 3건</em></i><a href="https://korahnchild-cmd.github.io/blindspotlite/" target="_blank" rel="noopener">열어 보기</a></div></div>
-<div class="self rv"><b>지금 보고 계신 이 웹페이지도 김성훈이 직접 만들었습니다.</b><span>움직이는 자동차 도면과 호스, 검사 지그, 스피커의 3D 영상까지 모두 포함입니다.</span></div>
 </div>
 </section>
 
@@ -1086,6 +1114,28 @@ if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[e
 })();
 
 (function(){var b=document.getElementById('calm');b.addEventListener('click',function(){var c=window.__calm=!window.__calm;document.documentElement.classList.toggle('calm',c);b.setAttribute('aria-pressed',c);b.textContent=c?'다시 움직이기':'움직임 멈춤';window.dispatchEvent(new Event('calm'))})})();
+
+/* 업무 도구 시연 (가상 제품) */
+(function(){
+var P=[['S-101','소형 기어용 저소음 그리스','Low-noise gear grease',['기어','슬라이드 레일'],-40,150,[1,0,1],'플라스틱 기어에 안전, 소음 감소'],
+['S-114','고하중 기어용 그리스','Heavy-load gear grease',['기어','베어링'],-20,180,[0,0,1],'큰 하중에서 마모 감소'],
+['S-203','고속 베어링용 그리스','High-speed bearing grease',['베어링'],-40,160,[1,0,0],'고속 회전, 긴 수명'],
+['S-220','식품 설비용 그리스','Food-machinery grease',['베어링','기어','슬라이드 레일'],-30,160,[1,1,1],'식품 설비에 사용, 물에 잘 씻기지 않음'],
+['S-305','전기 접점용 그리스','Electrical contact grease',['전기 접점'],-40,150,[1,0,1],'접점 부식 방지, 저온에서 부드러움'],
+['S-318','고온 접점용 그리스','High-temp contact grease',['전기 접점','고온 설비'],-30,230,[1,0,0],'고온에서 접촉 저항 유지'],
+['S-402','레일용 감촉 그리스','Rail damping grease',['슬라이드 레일'],-40,140,[1,0,1],'움직임이 부드럽고 일정함'],
+['S-507','고온 설비용 불소 그리스','High-temp fluorinated grease',['고온 설비','베어링','기어','슬라이드 레일'],-20,260,[1,1,1],'260℃까지 사용, 식품 설비 가능']];
+var d=document.getElementById('dm'),r=document.getElementById('dmr'),t=document.getElementById('dmt'),l=document.getElementById('dmp'),x=document.getElementById('dmx');
+var E={'기어':'gears','베어링':'bearings','전기 접점':'electrical contacts','슬라이드 레일':'slide rails','고온 설비':'high-temperature equipment','안전자료(MSDS)':'Safety Data Sheet','시험성적서':'Test report','제품 규격서':'Technical data sheet'};
+function on(k){return [].slice.call(d.querySelectorAll('[data-k="'+k+'"] button')).map(function(b,i){return b.getAttribute('aria-pressed')==='true'?[b.textContent,i]:null}).filter(Boolean)}
+function run(){var u=on('use')[0][0],T=+r.value,c=on('c').map(function(q){return q[1]}),D=on('d').map(function(q){return q[0]}),en=on('l')[0][1]===1;t.textContent=T+'℃';
+var R=P.filter(function(p){return p[3].indexOf(u)>=0&&p[5]>=T&&c.every(function(i){return p[6][i]})}).sort(function(a,b){return (a[3][0]===u?0:1)-(b[3][0]===u?0:1)||a[5]-b[5]}).slice(0,3);
+l.innerHTML=R.length?R.map(function(p){return '<li><i>'+p[0]+'</i><b>'+p[1]+'</b><span>'+p[4]+' ~ '+p[5]+'℃, '+p[7]+'</span></li>'}).join(''):'<li class="no">조건에 맞는 기존 제품이 없습니다. 맞춤 개발 상담으로 넘깁니다.</li>';
+if(en)x.textContent=R.length?'Thank you for your inquiry.\n\nFor '+E[u]+' operating up to '+T+'°C, we recommend '+R[0][0]+' ('+R[0][2]+').'+(D.length?'\n\nAttached documents:\n'+D.map(function(q){return '- '+E[q]+' ('+R[0][0]+', English)'}).join('\n'):'')+'\n\nPlease let us know if you would like a sample.':'Thank you for your inquiry.\n\nYour conditions ('+E[u]+', up to '+T+'°C) require a custom formulation. Our engineer will contact you to discuss the details.';
+else x.textContent=R.length?'문의 주셔서 감사합니다.\n\n'+u+', 최고 '+T+'℃ 조건에는 '+R[0][0]+' '+R[0][1]+'를 추천드립니다.'+(D.length?'\n\n첨부 서류:\n'+D.map(function(q){return '- '+q+' ('+R[0][0]+', 최신본)'}).join('\n'):'')+'\n\n샘플이 필요하시면 말씀해 주세요.':'문의 주셔서 감사합니다.\n\n'+u+', 최고 '+T+'℃ 조건은 맞춤 개발이 필요합니다. 담당 연구원이 사용 조건을 확인하러 연락드리겠습니다.'}
+d.addEventListener('click',function(e){var b=e.target.closest('.op button');if(!b)return;var g=b.parentNode,k=g.dataset.k;if(k==='use'||k==='l')[].forEach.call(g.children,function(q){q.setAttribute('aria-pressed',q===b)});else b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');run()});
+r.addEventListener('input',run);run();
+})();
 
 /* mobile */
 (function(){
